@@ -1,0 +1,5 @@
+/**
+ * @deprecated Use css/main.css and css/features.css instead.
+ */
+@import url('css/main.css');
+@import url('css/features.css');

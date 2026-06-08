@@ -1,0 +1,181 @@
+/* App & system icons */
+.app-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--icon-size, 32px);
+    height: var(--icon-size, 32px);
+    flex-shrink: 0;
+    line-height: 0;
+    vertical-align: middle;
+}
+.app-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+/* Windows — Fluent flat tile */
+.app-icon--windows svg {
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.22));
+}
+/* macOS — soft squircle depth */
+.app-icon--macos svg {
+    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.38));
+}
+/* Ubuntu — Yaru subtle lift */
+.app-icon--ubuntu svg {
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+}
+.app-icon--tray {
+    --icon-size: 20px;
+    color: rgba(255, 255, 255, 0.92);
+}
+.app-icon--tray svg {
+    filter: none;
+}
+.app-icon--inline {
+    --icon-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+}
+.app-icon--inline svg {
+    filter: none;
+}
+
+.desktop-icon-item .app-icon {
+    --icon-size: 44px;
+    display: flex;
+    margin: 0 auto 6px;
+}
+.desktop-icon-item span:not(.app-icon) {
+    font-size: 11px;
+    line-height: 1.25;
+    display: block;
+}
+
+.start-app-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.start-app-item .app-icon {
+    --icon-size: 40px;
+}
+.start-app-name {
+    display: block;
+    line-height: 1.2;
+}
+
+.mac-dock-icon .app-icon {
+    --icon-size: 36px;
+    display: flex;
+    margin: 0 auto 4px;
+}
+.mac-dock-icon > span:last-child {
+    font-size: 10px;
+    opacity: 0.9;
+}
+
+.ubuntu-dock-icon .app-icon {
+    --icon-size: 28px;
+}
+.ubuntu-dock-icon .label {
+    font-size: 8px;
+    margin-top: 2px;
+    max-width: 44px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.spotlight-result .app-icon {
+    --icon-size: 28px;
+}
+
+.holo-app .app-icon {
+    --icon-size: 36px;
+    display: flex;
+    margin: 0 auto 6px;
+}
+.os-windows .holo-app .app-icon svg {
+    filter: drop-shadow(0 0 10px rgba(0, 120, 212, 0.45));
+}
+.os-macos .holo-app .app-icon svg {
+    filter: drop-shadow(0 0 14px rgba(10, 132, 255, 0.4));
+}
+.os-ubuntu .holo-app .app-icon svg {
+    filter: drop-shadow(0 0 12px rgba(233, 84, 32, 0.4));
+}
+
+.os-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.os-option .app-icon--os {
+    --icon-size: 36px;
+}
+.os-option .os-name {
+    font-size: 15px;
+}
+
+.boot-logo .app-icon {
+    --icon-size: 72px;
+}
+.boot-logo .app-icon svg {
+    filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.4));
+}
+
+.lock-bg-btn .app-icon,
+.wp-upload-icon .app-icon {
+    --icon-size: 22px;
+    color: #fff;
+}
+.lock-bg-btn,
+.wp-upload-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.taskbar-search .app-icon--inline {
+    --icon-size: 16px;
+    opacity: 0.9;
+}
+
+.start-footer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.browser-links .app-icon {
+    --icon-size: 16px;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.taskbar-win-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.taskbar-win-btn .app-icon {
+    --icon-size: 16px;
+}
+.taskbar-win-btn .app-icon svg {
+    filter: none;
+}
+.taskbar-win-title {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mac-spotlight {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
